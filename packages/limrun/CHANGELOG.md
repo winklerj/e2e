@@ -1,5 +1,28 @@
 # @e2e-dev/limrun
 
+## 0.3.0
+
+### Minor Changes
+
+- **Breaking:** Require `@e2e-dev/mobile` 0.14.0 or newer. ([#2907](https://github.com/e2e-inc/e2e/pull/2907))
+  
+  BrowserStack and Limrun now load their providers from `@agent-device/browserstack` and `@agent-device/limrun`.
+  
+  #### Migration
+  
+  Update the mobile engine alongside your provider.
+  
+  ```diff
+  - "@e2e-dev/mobile": "^0.13.1"
+  + "@e2e-dev/mobile": "^0.14.0"
+  ```
+
+### Patch Changes
+
+- Bump `agent-device` and its provider packages to 0.22.21. ([#4254](https://github.com/e2e-inc/e2e/pull/4254))
+
+- Reduce config and CLI startup time when importing `notte()`, `e2b()`, and `limrun()` by deferring runtime dependencies until a run uses them. ([#4396](https://github.com/e2e-inc/e2e/pull/4396))
+
 ## 0.2.9
 
 ### Patch Changes

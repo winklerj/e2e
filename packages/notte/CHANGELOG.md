@@ -1,5 +1,11 @@
 # @e2e-dev/notte
 
+## 0.0.2
+
+### Patch Changes
+
+- Reduce config and CLI startup time when importing `notte()`, `e2b()`, and `limrun()` by deferring runtime dependencies until a run uses them. ([#4396](https://github.com/e2e-inc/e2e/pull/4396))
+
 ## 0.0.1
 
 ### Patch Changes
